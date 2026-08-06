@@ -69,7 +69,6 @@ Operators put on a headset, step into a 3D replica of the robot's workspace, and
 └── README.md
 ```
 
-> *Note: rename the firmware folder to reflect what it actually contains (this is MicroPython/MQTT, not ROS2) if it's currently named otherwise in your repo.*
 
 ## Getting Started
 
