@@ -44,7 +44,7 @@ Operators put on a headset, step into a 3D replica of the robot's workspace, and
 | VR Hardware | Meta Quest 3S |
 | Simulation & VR | Unity 3D, C#, XR Interaction Toolkit |
 | CAD & 3D Modeling | Autodesk Fusion 360, exported as URDF and imported into Unity |
-| Messaging / IoT | MQTT protocol, Mosquitto broker |
+| Messaging / IoT | MQTT protocol, HiveMQ broker |
 | Robot Firmware | MicroPython on ESP32 |
 | Hardware Interfacing | Python (Paho-MQTT), serial communication, PWM motor control |
 | End Effector | Vacuum suction nozzle for object manipulation |
@@ -75,7 +75,7 @@ Operators put on a headset, step into a 3D replica of the robot's workspace, and
 ### Prerequisites
 - Unity 2021 LTS or later, with the XR Interaction Toolkit package
 - A compatible VR headset (e.g. Meta Quest, Valve Index) and its Unity SDK
-- An MQTT broker — either self-hosted [Mosquitto](https://mosquitto.org/) or a cloud broker
+- An MQTT broker —  self-hosted [HiveMQ](https://www.hivemq.com/) or a cloud broker
 - ESP32 microcontroller flashed with MicroPython
 - Python 3.9+ with `paho-mqtt` for any host-side bridging scripts
 
@@ -92,7 +92,7 @@ Operators put on a headset, step into a 3D replica of the robot's workspace, and
    - Open the main scene and press Play to test in-editor, or build to your headset.
 
 3. **MQTT broker**
-   - Run Mosquitto locally, or point to your existing broker.
+   - Run HiveMQ locally, or point to your existing broker.
    - Update the broker address/port in Unity's MQTT client config and in `esp32MqttHandler.py`.
 
 4. **Robot firmware**
